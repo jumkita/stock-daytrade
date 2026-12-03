@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-03T06:18:02.174223+00:00",
+  "updated": "2026-12-03T07:06:25.634604+00:00",
   "backtest_driven": true,
   "quadrant_screening": true,
-  "unique_tickers": 13,
-  "signal_count": 13,
+  "unique_tickers": 15,
+  "signal_count": 15,
   "quadrant_top": [
-    "【4631】総合スコア: 75点 | サイン: 包み線 | 需給(出来高): 0.7倍 | セクター: 良 | ROE: 13.9% | 現在値: ¥4,965 | TP: ¥5,113 | SL: ¥4,891",
-    "【7203】総合スコア: 75点 | サイン: たくり線 | 需給(出来高): 0.7倍 | セクター: 良 | ROE: 11.6% | 現在値: ¥3,440 | TP: ¥3,501 | SL: ¥3,410",
-    "【5301】総合スコア: 50点 | サイン: 包み線 | 需給(出来高): 0.7倍 | セクター: 良 | ROE: 7.2% | 現在値: ¥1,602 | TP: ¥1,659 | SL: ¥1,573",
-    "【7272】総合スコア: 50点 | サイン: 包み線 | 需給(出来高): 0.5倍 | セクター: 良 | ROE: 13.5% | 現在値: ¥1,829 | TP: ¥1,872 | SL: ¥1,808",
-    "【4061】総合スコア: 50点 | サイン: 包み線 | 需給(出来高): 0.6倍 | セクター: 良 | ROE: 4.4% | 現在値: ¥2,898 | TP: ¥2,959 | SL: ¥2,867"
+    "【4631】総合スコア: 75点 | サイン: 包み線 | 需給(出来高): 1.1倍 | セクター: 良 | ROE: 13.9% | 現在値: ¥4,986 | TP: ¥5,135 | SL: ¥4,912",
+    "【7272】総合スコア: 75点 | サイン: 赤三兵、上昇三法 | 需給(出来高): 0.9倍 | セクター: 良 | ROE: 13.5% | 現在値: ¥1,838 | TP: ¥1,881 | SL: ¥1,817",
+    "【5801】総合スコア: 60点 | サイン: 包み線 | 需給(出来高): 1.2倍 | セクター: 悪 | ROE: 28.4% | 現在値: ¥2,306 | TP: ¥2,427 | SL: ¥2,245",
+    "【5301】総合スコア: 50点 | サイン: 包み線 | 需給(出来高): 1.1倍 | セクター: 良 | ROE: 7.2% | 現在値: ¥1,612 | TP: ¥1,670 | SL: ¥1,584",
+    "【4061】総合スコア: 50点 | サイン: 包み線 | 需給(出来高): 0.8倍 | セクター: 良 | ROE: 4.4% | 現在値: ¥2,907 | TP: ¥2,969 | SL: ¥2,876"
   ],
   "items": [
     {
@@ -27,21 +27,21 @@
         "fundamental": 20.0
       },
       "quadrant_sign": "包み線",
-      "vol_ratio": 0.71,
+      "vol_ratio": 1.11,
       "sector_label": "良",
       "roe_pct": 13.87,
-      "entry": 4965.0,
-      "tp": 5113.33,
-      "sl": 4890.84,
-      "formatted_line": "【4631】総合スコア: 75点 | サイン: 包み線 | 需給(出来高): 0.7倍 | セクター: 良 | ROE: 13.9% | 現在値: ¥4,965 | TP: ¥5,113 | SL: ¥4,891"
+      "entry": 4986.0,
+      "tp": 5134.96,
+      "sl": 4911.52,
+      "formatted_line": "【4631】総合スコア: 75点 | サイン: 包み線 | 需給(出来高): 1.1倍 | セクター: 良 | ROE: 13.9% | 現在値: ¥4,986 | TP: ¥5,135 | SL: ¥4,912"
     },
     {
-      "ticker": "7203.T",
-      "name": "TOYOTA MOTOR CORP",
-      "pattern_name": "スパイクロー",
-      "win_rate": 0.8182,
-      "sample_count": 11,
-      "avg_return_pct": 1.7695,
+      "ticker": "7272.T",
+      "name": "YAMAHA MOTOR CO",
+      "pattern_name": "包み線",
+      "win_rate": 0.6087,
+      "sample_count": 23,
+      "avg_return_pct": 2.3353,
       "quadrant_score": 75.0,
       "quadrant_breakdown": {
         "sector": 15,
@@ -49,14 +49,37 @@
         "technical": 40.0,
         "fundamental": 20.0
       },
-      "quadrant_sign": "たくり線",
-      "vol_ratio": 0.71,
+      "quadrant_sign": "赤三兵、上昇三法",
+      "vol_ratio": 0.93,
       "sector_label": "良",
-      "roe_pct": 11.58,
-      "entry": 3440.0,
-      "tp": 3500.87,
-      "sl": 3409.56,
-      "formatted_line": "【7203】総合スコア: 75点 | サイン: たくり線 | 需給(出来高): 0.7倍 | セクター: 良 | ROE: 11.6% | 現在値: ¥3,440 | TP: ¥3,501 | SL: ¥3,410"
+      "roe_pct": 13.48,
+      "entry": 1838.0,
+      "tp": 1880.92,
+      "sl": 1816.54,
+      "formatted_line": "【7272】総合スコア: 75点 | サイン: 赤三兵、上昇三法 | 需給(出来高): 0.9倍 | セクター: 良 | ROE: 13.5% | 現在値: ¥1,838 | TP: ¥1,881 | SL: ¥1,817"
+    },
+    {
+      "ticker": "5801.T",
+      "name": "FURUKAWA ELECTRIC CO",
+      "pattern_name": "陰線後の陽線",
+      "win_rate": 0.6087,
+      "sample_count": 46,
+      "avg_return_pct": 5.2572,
+      "quadrant_score": 60.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 25,
+        "technical": 25.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "包み線",
+      "vol_ratio": 1.25,
+      "sector_label": "悪",
+      "roe_pct": 28.45,
+      "entry": 2305.5,
+      "tp": 2426.7,
+      "sl": 2244.9,
+      "formatted_line": "【5801】総合スコア: 60点 | サイン: 包み線 | 需給(出来高): 1.2倍 | セクター: 悪 | ROE: 28.4% | 現在値: ¥2,306 | TP: ¥2,427 | SL: ¥2,245"
     },
     {
       "ticker": "5301.T",
@@ -73,36 +96,13 @@
         "fundamental": 10.0
       },
       "quadrant_sign": "包み線",
-      "vol_ratio": 0.71,
+      "vol_ratio": 1.05,
       "sector_label": "良",
       "roe_pct": 7.22,
-      "entry": 1601.5,
-      "tp": 1659.06,
-      "sl": 1572.72,
-      "formatted_line": "【5301】総合スコア: 50点 | サイン: 包み線 | 需給(出来高): 0.7倍 | セクター: 良 | ROE: 7.2% | 現在値: ¥1,602 | TP: ¥1,659 | SL: ¥1,573"
-    },
-    {
-      "ticker": "7272.T",
-      "name": "YAMAHA MOTOR CO",
-      "pattern_name": "包み線",
-      "win_rate": 0.6087,
-      "sample_count": 23,
-      "avg_return_pct": 2.3353,
-      "quadrant_score": 50.0,
-      "quadrant_breakdown": {
-        "sector": 15,
-        "volume": 0.0,
-        "technical": 15.0,
-        "fundamental": 20.0
-      },
-      "quadrant_sign": "包み線",
-      "vol_ratio": 0.52,
-      "sector_label": "良",
-      "roe_pct": 13.48,
-      "entry": 1829.0,
-      "tp": 1871.71,
-      "sl": 1807.64,
-      "formatted_line": "【7272】総合スコア: 50点 | サイン: 包み線 | 需給(出来高): 0.5倍 | セクター: 良 | ROE: 13.5% | 現在値: ¥1,829 | TP: ¥1,872 | SL: ¥1,808"
+      "entry": 1612.5,
+      "tp": 1670.46,
+      "sl": 1583.52,
+      "formatted_line": "【5301】総合スコア: 50点 | サイン: 包み線 | 需給(出来高): 1.1倍 | セクター: 良 | ROE: 7.2% | 現在値: ¥1,612 | TP: ¥1,670 | SL: ¥1,584"
     },
     {
       "ticker": "4061.T",
@@ -119,13 +119,13 @@
         "fundamental": 10.0
       },
       "quadrant_sign": "包み線",
-      "vol_ratio": 0.56,
+      "vol_ratio": 0.83,
       "sector_label": "良",
       "roe_pct": 4.43,
-      "entry": 2898.0,
-      "tp": 2959.39,
-      "sl": 2867.31,
-      "formatted_line": "【4061】総合スコア: 50点 | サイン: 包み線 | 需給(出来高): 0.6倍 | セクター: 良 | ROE: 4.4% | 現在値: ¥2,898 | TP: ¥2,959 | SL: ¥2,867"
+      "entry": 2907.0,
+      "tp": 2968.58,
+      "sl": 2876.21,
+      "formatted_line": "【4061】総合スコア: 50点 | サイン: 包み線 | 需給(出来高): 0.8倍 | セクター: 良 | ROE: 4.4% | 現在値: ¥2,907 | TP: ¥2,969 | SL: ¥2,876"
     },
     {
       "ticker": "9101.T",
@@ -142,21 +142,21 @@
         "fundamental": 10.0
       },
       "quadrant_sign": "上昇三法",
-      "vol_ratio": 0.84,
+      "vol_ratio": 1.13,
       "sector_label": "良",
       "roe_pct": 10.24,
-      "entry": 6954.0,
-      "tp": 7066.28,
-      "sl": 6897.86,
-      "formatted_line": "【9101】総合スコア: 50点 | サイン: 上昇三法 | 需給(出来高): 0.8倍 | セクター: 良 | ROE: 10.2% | 現在値: ¥6,954 | TP: ¥7,066 | SL: ¥6,898"
+      "entry": 6951.0,
+      "tp": 7063.23,
+      "sl": 6894.88,
+      "formatted_line": "【9101】総合スコア: 50点 | サイン: 上昇三法 | 需給(出来高): 1.1倍 | セクター: 良 | ROE: 10.2% | 現在値: ¥6,951 | TP: ¥7,063 | SL: ¥6,895"
     },
     {
       "ticker": "3863.T",
       "name": "NIPPON PAPER INDUSTRIES CO LTD",
       "pattern_name": "包み線",
-      "win_rate": 0.6389,
-      "sample_count": 36,
-      "avg_return_pct": 1.5057,
+      "win_rate": 0.6316,
+      "sample_count": 38,
+      "avg_return_pct": 1.5673,
       "quadrant_score": 50.0,
       "quadrant_breakdown": {
         "sector": 15,
@@ -165,36 +165,36 @@
         "fundamental": 10.0
       },
       "quadrant_sign": "包み線",
-      "vol_ratio": 0.9,
+      "vol_ratio": 1.14,
       "sector_label": "良",
       "roe_pct": 3.38,
-      "entry": 1203.0,
-      "tp": 1221.11,
-      "sl": 1193.94,
-      "formatted_line": "【3863】総合スコア: 50点 | サイン: 包み線 | 需給(出来高): 0.9倍 | セクター: 良 | ROE: 3.4% | 現在値: ¥1,203 | TP: ¥1,221 | SL: ¥1,194"
+      "entry": 1202.0,
+      "tp": 1220.84,
+      "sl": 1192.58,
+      "formatted_line": "【3863】総合スコア: 50点 | サイン: 包み線 | 需給(出来高): 1.1倍 | セクター: 良 | ROE: 3.4% | 現在値: ¥1,202 | TP: ¥1,221 | SL: ¥1,193"
     },
     {
-      "ticker": "5801.T",
-      "name": "FURUKAWA ELECTRIC CO",
-      "pattern_name": "陰線後の陽線",
-      "win_rate": 0.6087,
-      "sample_count": 46,
-      "avg_return_pct": 5.2572,
+      "ticker": "7735.T",
+      "name": "SCREEN HOLDINGS CO LTD",
+      "pattern_name": "包み線",
+      "win_rate": 0.6562,
+      "sample_count": 32,
+      "avg_return_pct": 2.4509,
       "quadrant_score": 45.0,
       "quadrant_breakdown": {
         "sector": 0.0,
-        "volume": 10,
+        "volume": 0.0,
         "technical": 25.0,
-        "fundamental": 10.0
+        "fundamental": 20.0
       },
       "quadrant_sign": "包み線",
-      "vol_ratio": 1.19,
+      "vol_ratio": 0.95,
       "sector_label": "悪",
-      "roe_pct": 28.45,
-      "entry": 2275.0,
-      "tp": 2394.6,
-      "sl": 2215.2,
-      "formatted_line": "【5801】総合スコア: 45点 | サイン: 包み線 | 需給(出来高): 1.2倍 | セクター: 悪 | ROE: 28.4% | 現在値: ¥2,275 | TP: ¥2,395 | SL: ¥2,215"
+      "roe_pct": 20.55,
+      "entry": 8410.0,
+      "tp": 8616.12,
+      "sl": 8306.94,
+      "formatted_line": "【7735】総合スコア: 45点 | サイン: 包み線 | 需給(出来高): 0.9倍 | セクター: 悪 | ROE: 20.6% | 現在値: ¥8,410 | TP: ¥8,616 | SL: ¥8,307"
     },
     {
       "ticker": "6981.T",
@@ -211,13 +211,36 @@
         "fundamental": 20.0
       },
       "quadrant_sign": "包み線",
-      "vol_ratio": 0.79,
+      "vol_ratio": 0.9,
       "sector_label": "悪",
       "roe_pct": 10.74,
-      "entry": 5897.0,
-      "tp": 6006.64,
-      "sl": 5842.18,
-      "formatted_line": "【6981】総合スコア: 45点 | サイン: 包み線 | 需給(出来高): 0.8倍 | セクター: 悪 | ROE: 10.7% | 現在値: ¥5,897 | TP: ¥6,007 | SL: ¥5,842"
+      "entry": 5949.0,
+      "tp": 6059.6,
+      "sl": 5893.7,
+      "formatted_line": "【6981】総合スコア: 45点 | サイン: 包み線 | 需給(出来高): 0.9倍 | セクター: 悪 | ROE: 10.7% | 現在値: ¥5,949 | TP: ¥6,060 | SL: ¥5,894"
+    },
+    {
+      "ticker": "5803.T",
+      "name": "FUJIKURA",
+      "pattern_name": "包み線",
+      "win_rate": 0.64,
+      "sample_count": 25,
+      "avg_return_pct": 2.3141,
+      "quadrant_score": 35.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "包み線",
+      "vol_ratio": 1.0,
+      "sector_label": "悪",
+      "roe_pct": 45.12,
+      "entry": 2614.5,
+      "tp": 2675.0,
+      "sl": 2584.25,
+      "formatted_line": "【5803】総合スコア: 35点 | サイン: 包み線 | 需給(出来高): 1.0倍 | セクター: 悪 | ROE: 45.1% | 現在値: ¥2,614 | TP: ¥2,675 | SL: ¥2,584"
     },
     {
       "ticker": "8053.T",
@@ -225,7 +248,7 @@
       "pattern_name": "陰線後の陽線",
       "win_rate": 0.6047,
       "sample_count": 43,
-      "avg_return_pct": 1.5106,
+      "avg_return_pct": 1.5184,
       "quadrant_score": 35.0,
       "quadrant_breakdown": {
         "sector": 15,
@@ -234,13 +257,36 @@
         "fundamental": 20.0
       },
       "quadrant_sign": "陰線後の陽線",
-      "vol_ratio": 0.46,
+      "vol_ratio": 0.83,
       "sector_label": "良",
       "roe_pct": 13.62,
-      "entry": 1680.5,
-      "tp": 1705.89,
-      "sl": 1667.81,
-      "formatted_line": "【8053】総合スコア: 35点 | サイン: 陰線後の陽線 | 需給(出来高): 0.5倍 | セクター: 良 | ROE: 13.6% | 現在値: ¥1,680 | TP: ¥1,706 | SL: ¥1,668"
+      "entry": 1682.5,
+      "tp": 1708.05,
+      "sl": 1669.73,
+      "formatted_line": "【8053】総合スコア: 35点 | サイン: 陰線後の陽線 | 需給(出来高): 0.8倍 | セクター: 良 | ROE: 13.6% | 現在値: ¥1,682 | TP: ¥1,708 | SL: ¥1,670"
+    },
+    {
+      "ticker": "7267.T",
+      "name": "HONDA MOTOR CO",
+      "pattern_name": "ピンバー",
+      "win_rate": 0.6429,
+      "sample_count": 14,
+      "avg_return_pct": 2.4283,
+      "quadrant_score": 30.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 15.0,
+        "fundamental": 0.0
+      },
+      "quadrant_sign": "ピンバー",
+      "vol_ratio": 0.73,
+      "sector_label": "良",
+      "roe_pct": -1.15,
+      "entry": 1811.0,
+      "tp": 1854.98,
+      "sl": 1789.01,
+      "formatted_line": "【7267】総合スコア: 30点 | サイン: ピンバー | 需給(出来高): 0.7倍 | セクター: 良 | ROE: -1.1% | 現在値: ¥1,811 | TP: ¥1,855 | SL: ¥1,789"
     },
     {
       "ticker": "6976.T",
@@ -257,13 +303,13 @@
         "fundamental": 0.0
       },
       "quadrant_sign": "包み線",
-      "vol_ratio": 0.88,
+      "vol_ratio": 0.94,
       "sector_label": "悪",
       "roe_pct": 4.92,
-      "entry": 7980.0,
-      "tp": 8238.99,
-      "sl": 7850.5,
-      "formatted_line": "【6976】総合スコア: 25点 | サイン: 包み線 | 需給(出来高): 0.9倍 | セクター: 悪 | ROE: 4.9% | 現在値: ¥7,980 | TP: ¥8,239 | SL: ¥7,850"
+      "entry": 8073.0,
+      "tp": 8335.01,
+      "sl": 7942.0,
+      "formatted_line": "【6976】総合スコア: 25点 | サイン: 包み線 | 需給(出来高): 0.9倍 | セクター: 悪 | ROE: 4.9% | 現在値: ¥8,073 | TP: ¥8,335 | SL: ¥7,942"
     },
     {
       "ticker": "8331.T",
@@ -280,13 +326,13 @@
         "fundamental": 20.0
       },
       "quadrant_sign": "インサイドバー",
-      "vol_ratio": 0.5,
+      "vol_ratio": 0.83,
       "sector_label": "悪",
       "roe_pct": 8.49,
-      "entry": 2492.0,
-      "tp": 2530.46,
-      "sl": 2472.77,
-      "formatted_line": "【8331】総合スコア: 20点 | サイン: インサイドバー | 需給(出来高): 0.5倍 | セクター: 悪 | ROE: 8.5% | 現在値: ¥2,492 | TP: ¥2,530 | SL: ¥2,473"
+      "entry": 2497.5,
+      "tp": 2536.05,
+      "sl": 2478.23,
+      "formatted_line": "【8331】総合スコア: 20点 | サイン: インサイドバー | 需給(出来高): 0.8倍 | セクター: 悪 | ROE: 8.5% | 現在値: ¥2,498 | TP: ¥2,536 | SL: ¥2,478"
     },
     {
       "ticker": "2501.T",
@@ -303,13 +349,13 @@
         "fundamental": 0.0
       },
       "quadrant_sign": "インサイドバー",
-      "vol_ratio": 0.57,
+      "vol_ratio": 0.89,
       "sector_label": "悪",
       "roe_pct": 5.0,
-      "entry": 2141.5,
-      "tp": 2180.14,
-      "sl": 2122.18,
-      "formatted_line": "【2501】総合スコア: 15点 | サイン: インサイドバー | 需給(出来高): 0.6倍 | セクター: 悪 | ROE: 5.0% | 現在値: ¥2,142 | TP: ¥2,180 | SL: ¥2,122"
+      "entry": 2140.5,
+      "tp": 2179.12,
+      "sl": 2121.19,
+      "formatted_line": "【2501】総合スコア: 15点 | サイン: インサイドバー | 需給(出来高): 0.9倍 | セクター: 悪 | ROE: 5.0% | 現在値: ¥2,140 | TP: ¥2,179 | SL: ¥2,121"
     }
   ],
   "items_sell": [
@@ -317,48 +363,62 @@
       "ticker": "2002.T",
       "name": "NISSHIN SEIFUN GROUP INC",
       "pattern_name": "リバーサルハイ",
-      "entry": 2427.0,
-      "formatted_line": "【2002.T】リバーサルハイ | 勝率: 73% (サンプル11回) | 現在値: ¥2,427"
-    },
-    {
-      "ticker": "2432.T",
-      "name": "DENA CO LTD",
-      "pattern_name": "リバーサルハイ",
-      "entry": 2616.5,
-      "formatted_line": "【2432.T】リバーサルハイ | 勝率: 71% (サンプル7回) | 現在値: ¥2,616"
+      "entry": 2424.0,
+      "formatted_line": "【2002.T】リバーサルハイ | 勝率: 73% (サンプル11回) | 現在値: ¥2,424"
     },
     {
       "ticker": "4704.T",
       "name": "TREND MICRO INC",
       "pattern_name": "赤三兵の先詰",
-      "entry": 7994.0,
-      "formatted_line": "【4704.T】赤三兵の先詰 | 勝率: 100% (サンプル3回) | 現在値: ¥7,994"
+      "entry": 7995.0,
+      "formatted_line": "【4704.T】赤三兵の先詰 | 勝率: 100% (サンプル3回) | 現在値: ¥7,995"
     },
     {
       "ticker": "4755.T",
       "name": "RAKUTEN GROUP INC",
       "pattern_name": "スパイクハイ",
-      "entry": 538.0999755859375,
+      "entry": 538.4000244140625,
       "formatted_line": "【4755.T】スパイクハイ | 勝率: 70% (サンプル20回) | 現在値: ¥538"
     },
     {
       "ticker": "6954.T",
       "name": "FANUC CORPORATION",
       "pattern_name": "アウトサイドバー",
-      "entry": 5769.0,
-      "formatted_line": "【6954.T】アウトサイドバー | 勝率: 71% (サンプル14回) | 現在値: ¥5,769"
+      "entry": 5787.0,
+      "formatted_line": "【6954.T】アウトサイドバー | 勝率: 71% (サンプル14回) | 現在値: ¥5,787"
+    },
+    {
+      "ticker": "7832.T",
+      "name": "BANDAI NAMCO HOLDINGS INC",
+      "pattern_name": "陰のつつみ",
+      "entry": 7193.0,
+      "formatted_line": "【7832.T】陰のつつみ | 勝率: 77% (サンプル30回) | 現在値: ¥7,193"
+    },
+    {
+      "ticker": "9005.T",
+      "name": "TOKYU CORP",
+      "pattern_name": "スパイクハイ",
+      "entry": 1541.5,
+      "formatted_line": "【9005.T】スパイクハイ | 勝率: 71% (サンプル17回) | 現在値: ¥1,542"
     },
     {
       "ticker": "9201.T",
       "name": "JAPAN AIRLINES CO LTD",
       "pattern_name": "赤三兵の先詰",
-      "entry": 3535.0,
-      "formatted_line": "【9201.T】赤三兵の先詰 | 勝率: 100% (サンプル4回) | 現在値: ¥3,535"
+      "entry": 3534.0,
+      "formatted_line": "【9201.T】赤三兵の先詰 | 勝率: 100% (サンプル4回) | 現在値: ¥3,534"
+    },
+    {
+      "ticker": "9202.T",
+      "name": "ANA HOLDINGS INC",
+      "pattern_name": "スパイクハイ",
+      "entry": 3249.0,
+      "formatted_line": "【9202.T】スパイクハイ | 勝率: 83% (サンプル6回) | 現在値: ¥3,249"
     }
   ],
   "quadrant_stats": {
-    "before": 13,
-    "after": 13,
+    "before": 15,
+    "after": 15,
     "mode": "rank",
     "dropped_primary": 0,
     "dropped_ma": 0,
