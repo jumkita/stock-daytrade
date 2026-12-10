@@ -1,10 +1,354 @@
 {
-  "updated": "2026-12-09T20:46:41.889594+00:00",
+  "updated": "2026-12-10T06:17:41.889901+00:00",
   "backtest_driven": true,
   "quadrant_screening": true,
-  "unique_tickers": 0,
-  "signal_count": 0,
-  "quadrant_top": [],
-  "items": [],
-  "items_sell": []
+  "unique_tickers": 13,
+  "signal_count": 13,
+  "quadrant_top": [
+    "【7974】総合スコア: 75点 | サイン: 包み線 | 需給(出来高): 1.3倍 | セクター: 良 | ROE: 15.4% | 現在値: ¥9,004 | TP: ¥9,198 | SL: ¥8,907",
+    "【1721】総合スコア: 75点 | サイン: たくり線 | 需給(出来高): 0.5倍 | セクター: 良 | ROE: 10.5% | 現在値: ¥5,621 | TP: ¥5,724 | SL: ¥5,569",
+    "【6473】総合スコア: 50点 | サイン: 赤三兵、上昇三法、たくり線 | 需給(出来高): 0.5倍 | セクター: 悪 | ROE: 2.9% | 現在値: ¥2,095 | TP: ¥2,187 | SL: ¥2,049",
+    "【4061】総合スコア: 50点 | サイン: 赤三兵、上昇三法、たくり線 | 需給(出来高): 0.8倍 | セクター: 良 | ROE: 4.4% | 現在値: ¥2,954 | TP: ¥3,038 | SL: ¥2,912",
+    "【7911】総合スコア: 50点 | サイン: 上昇三法 | 需給(出来高): 0.9倍 | セクター: 良 | ROE: 5.9% | 現在値: ¥1,924 | TP: ¥1,974 | SL: ¥1,900"
+  ],
+  "items": [
+    {
+      "ticker": "7974.T",
+      "name": "NINTENDO CO LTD",
+      "pattern_name": "包み線",
+      "win_rate": 0.6,
+      "sample_count": 15,
+      "avg_return_pct": 2.1502,
+      "quadrant_score": 75.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 25,
+        "technical": 15.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "包み線",
+      "vol_ratio": 1.3,
+      "sector_label": "良",
+      "roe_pct": 15.38,
+      "entry": 9004.0,
+      "tp": 9197.6,
+      "sl": 8907.2,
+      "formatted_line": "【7974】総合スコア: 75点 | サイン: 包み線 | 需給(出来高): 1.3倍 | セクター: 良 | ROE: 15.4% | 現在値: ¥9,004 | TP: ¥9,198 | SL: ¥8,907"
+    },
+    {
+      "ticker": "1721.T",
+      "name": "COMSYS HOLDINGS CORP",
+      "pattern_name": "スパイクロー",
+      "win_rate": 0.8,
+      "sample_count": 10,
+      "avg_return_pct": 1.836,
+      "quadrant_score": 75.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 40.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "たくり線",
+      "vol_ratio": 0.52,
+      "sector_label": "良",
+      "roe_pct": 10.52,
+      "entry": 5621.0,
+      "tp": 5724.2,
+      "sl": 5569.4,
+      "formatted_line": "【1721】総合スコア: 75点 | サイン: たくり線 | 需給(出来高): 0.5倍 | セクター: 良 | ROE: 10.5% | 現在値: ¥5,621 | TP: ¥5,724 | SL: ¥5,569"
+    },
+    {
+      "ticker": "6473.T",
+      "name": "JTEKT CORPORATION",
+      "pattern_name": "スパイクロー",
+      "win_rate": 0.8333,
+      "sample_count": 6,
+      "avg_return_pct": 4.3902,
+      "quadrant_score": 50.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 40.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "赤三兵、上昇三法、たくり線",
+      "vol_ratio": 0.52,
+      "sector_label": "悪",
+      "roe_pct": 2.94,
+      "entry": 2095.0,
+      "tp": 2186.97,
+      "sl": 2049.01,
+      "formatted_line": "【6473】総合スコア: 50点 | サイン: 赤三兵、上昇三法、たくり線 | 需給(出来高): 0.5倍 | セクター: 悪 | ROE: 2.9% | 現在値: ¥2,095 | TP: ¥2,187 | SL: ¥2,049"
+    },
+    {
+      "ticker": "4061.T",
+      "name": "DENKA COMPANY LIMITED",
+      "pattern_name": "ピンバー",
+      "win_rate": 0.6429,
+      "sample_count": 14,
+      "avg_return_pct": 2.8362,
+      "quadrant_score": 50.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "赤三兵、上昇三法、たくり線",
+      "vol_ratio": 0.82,
+      "sector_label": "良",
+      "roe_pct": 4.43,
+      "entry": 2954.0,
+      "tp": 3037.78,
+      "sl": 2912.11,
+      "formatted_line": "【4061】総合スコア: 50点 | サイン: 赤三兵、上昇三法、たくり線 | 需給(出来高): 0.8倍 | セクター: 良 | ROE: 4.4% | 現在値: ¥2,954 | TP: ¥3,038 | SL: ¥2,912"
+    },
+    {
+      "ticker": "7911.T",
+      "name": "TOPPAN HOLDINGS INC",
+      "pattern_name": "二本たくり線",
+      "win_rate": 0.8571,
+      "sample_count": 7,
+      "avg_return_pct": 2.5544,
+      "quadrant_score": 50.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "上昇三法",
+      "vol_ratio": 0.87,
+      "sector_label": "良",
+      "roe_pct": 5.88,
+      "entry": 1924.5,
+      "tp": 1973.66,
+      "sl": 1899.92,
+      "formatted_line": "【7911】総合スコア: 50点 | サイン: 上昇三法 | 需給(出来高): 0.9倍 | セクター: 良 | ROE: 5.9% | 現在値: ¥1,924 | TP: ¥1,974 | SL: ¥1,900"
+    },
+    {
+      "ticker": "7832.T",
+      "name": "BANDAI NAMCO HOLDINGS INC",
+      "pattern_name": "包み線",
+      "win_rate": 0.6207,
+      "sample_count": 29,
+      "avg_return_pct": 1.573,
+      "quadrant_score": 50.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 15.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "包み線",
+      "vol_ratio": 0.64,
+      "sector_label": "良",
+      "roe_pct": 18.23,
+      "entry": 7298.0,
+      "tp": 7412.8,
+      "sl": 7240.6,
+      "formatted_line": "【7832】総合スコア: 50点 | サイン: 包み線 | 需給(出来高): 0.6倍 | セクター: 良 | ROE: 18.2% | 現在値: ¥7,298 | TP: ¥7,413 | SL: ¥7,241"
+    },
+    {
+      "ticker": "6098.T",
+      "name": "RECRUIT HOLDINGS CO LTD",
+      "pattern_name": "インサイドバー",
+      "win_rate": 0.6957,
+      "sample_count": 23,
+      "avg_return_pct": 1.5474,
+      "quadrant_score": 50.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 15.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "インサイドバー",
+      "vol_ratio": 0.42,
+      "sector_label": "良",
+      "roe_pct": 39.71,
+      "entry": 17610.0,
+      "tp": 17882.5,
+      "sl": 17473.75,
+      "formatted_line": "【6098】総合スコア: 50点 | サイン: インサイドバー | 需給(出来高): 0.4倍 | セクター: 良 | ROE: 39.7% | 現在値: ¥17,610 | TP: ¥17,882 | SL: ¥17,474"
+    },
+    {
+      "ticker": "8015.T",
+      "name": "TOYOTA TSUSHO CORP",
+      "pattern_name": "二本たくり線",
+      "win_rate": 0.7143,
+      "sample_count": 7,
+      "avg_return_pct": 3.331,
+      "quadrant_score": 45.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "たくり線",
+      "vol_ratio": 0.54,
+      "sector_label": "悪",
+      "roe_pct": 16.8,
+      "entry": 6264.0,
+      "tp": 6472.65,
+      "sl": 6159.67,
+      "formatted_line": "【8015】総合スコア: 45点 | サイン: たくり線 | 需給(出来高): 0.5倍 | セクター: 悪 | ROE: 16.8% | 現在値: ¥6,264 | TP: ¥6,473 | SL: ¥6,160"
+    },
+    {
+      "ticker": "7267.T",
+      "name": "HONDA MOTOR CO",
+      "pattern_name": "ピンバー",
+      "win_rate": 0.6154,
+      "sample_count": 13,
+      "avg_return_pct": 2.2061,
+      "quadrant_score": 40.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 40.0,
+        "fundamental": 0.0
+      },
+      "quadrant_sign": "たくり線",
+      "vol_ratio": 0.49,
+      "sector_label": "悪",
+      "roe_pct": -1.15,
+      "entry": 1835.5,
+      "tp": 1875.99,
+      "sl": 1815.25,
+      "formatted_line": "【7267】総合スコア: 40点 | サイン: たくり線 | 需給(出来高): 0.5倍 | セクター: 悪 | ROE: -1.1% | 現在値: ¥1,836 | TP: ¥1,876 | SL: ¥1,815"
+    },
+    {
+      "ticker": "3405.T",
+      "name": "KURARAY CO",
+      "pattern_name": "ピンバー",
+      "win_rate": 0.8,
+      "sample_count": 15,
+      "avg_return_pct": 1.9883,
+      "quadrant_score": 40.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 0.0
+      },
+      "quadrant_sign": "たくり線",
+      "vol_ratio": 0.52,
+      "sector_label": "良",
+      "roe_pct": 5.0,
+      "entry": 1824.0,
+      "tp": 1860.27,
+      "sl": 1805.87,
+      "formatted_line": "【3405】総合スコア: 40点 | サイン: たくり線 | 需給(出来高): 0.5倍 | セクター: 良 | ROE: 5.0% | 現在値: ¥1,824 | TP: ¥1,860 | SL: ¥1,806"
+    },
+    {
+      "ticker": "7203.T",
+      "name": "TOYOTA MOTOR CORP",
+      "pattern_name": "リバーサルロー",
+      "win_rate": 0.8,
+      "sample_count": 5,
+      "avg_return_pct": 3.5366,
+      "quadrant_score": 35.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 15.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "リバーサルロー",
+      "vol_ratio": 0.46,
+      "sector_label": "悪",
+      "roe_pct": 11.58,
+      "entry": 3388.0,
+      "tp": 3507.82,
+      "sl": 3328.09,
+      "formatted_line": "【7203】総合スコア: 35点 | サイン: リバーサルロー | 需給(出来高): 0.5倍 | セクター: 悪 | ROE: 11.6% | 現在値: ¥3,388 | TP: ¥3,508 | SL: ¥3,328"
+    },
+    {
+      "ticker": "2501.T",
+      "name": "SAPPORO BREWERIES LTD",
+      "pattern_name": "リバーサルロー",
+      "win_rate": 0.75,
+      "sample_count": 8,
+      "avg_return_pct": 2.2618,
+      "quadrant_score": 30.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 15.0,
+        "fundamental": 0.0
+      },
+      "quadrant_sign": "リバーサルロー",
+      "vol_ratio": 0.62,
+      "sector_label": "良",
+      "roe_pct": 5.0,
+      "entry": 2175.0,
+      "tp": 2224.19,
+      "sl": 2150.4,
+      "formatted_line": "【2501】総合スコア: 30点 | サイン: リバーサルロー | 需給(出来高): 0.6倍 | セクター: 良 | ROE: 5.0% | 現在値: ¥2,175 | TP: ¥2,224 | SL: ¥2,150"
+    },
+    {
+      "ticker": "5803.T",
+      "name": "FUJIKURA",
+      "pattern_name": "二本たくり線",
+      "win_rate": 0.7778,
+      "sample_count": 9,
+      "avg_return_pct": 3.3104,
+      "quadrant_score": 10.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 0.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "二本たくり線",
+      "vol_ratio": 0.88,
+      "sector_label": "悪",
+      "roe_pct": 45.12,
+      "entry": 2410.5,
+      "tp": 2490.3,
+      "sl": 2370.6,
+      "formatted_line": "【5803】総合スコア: 10点 | サイン: 二本たくり線 | 需給(出来高): 0.9倍 | セクター: 悪 | ROE: 45.1% | 現在値: ¥2,410 | TP: ¥2,490 | SL: ¥2,371"
+    }
+  ],
+  "items_sell": [
+    {
+      "ticker": "6146.T",
+      "name": "DISCO CORPORATION",
+      "pattern_name": "アウトサイドバー",
+      "entry": 45130.0,
+      "formatted_line": "【6146.T】アウトサイドバー | 勝率: 70% (サンプル20回) | 現在値: ¥45,130"
+    },
+    {
+      "ticker": "6501.T",
+      "name": "HITACHI",
+      "pattern_name": "赤三兵の先詰",
+      "entry": 5574.0,
+      "formatted_line": "【6501.T】赤三兵の先詰 | 勝率: 75% (サンプル4回) | 現在値: ¥5,574"
+    },
+    {
+      "ticker": "6753.T",
+      "name": "SHARP CORP",
+      "pattern_name": "スパイクハイ",
+      "entry": 427.0,
+      "formatted_line": "【6753.T】スパイクハイ | 勝率: 71% (サンプル21回) | 現在値: ¥427"
+    },
+    {
+      "ticker": "9005.T",
+      "name": "TOKYU CORP",
+      "pattern_name": "たくり",
+      "entry": 1543.5,
+      "formatted_line": "【9005.T】たくり | 勝率: 88% (サンプル17回) | 現在値: ¥1,544"
+    }
+  ],
+  "quadrant_stats": {
+    "before": 13,
+    "after": 13,
+    "mode": "rank",
+    "dropped_primary": 0,
+    "dropped_ma": 0,
+    "dropped_score": 0,
+    "unscored_kept": 0
+  }
 }
