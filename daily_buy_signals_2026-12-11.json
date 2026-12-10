@@ -1,0 +1,278 @@
+{
+  "updated": "2026-12-10T22:33:02.382600+00:00",
+  "backtest_driven": true,
+  "quadrant_screening": true,
+  "unique_tickers": 10,
+  "signal_count": 10,
+  "quadrant_top": [
+    "【7974】総合スコア: 75点 | サイン: 包み線 | 需給(出来高): 1.4倍 | セクター: 良 | ROE: 15.4% | 現在値: ¥9,016 | TP: ¥9,210 | SL: ¥8,919",
+    "【1721】総合スコア: 75点 | サイン: たくり線 | 需給(出来高): 1.0倍 | セクター: 良 | ROE: 10.5% | 現在値: ¥5,603 | TP: ¥5,706 | SL: ¥5,552",
+    "【7911】総合スコア: 60点 | サイン: 上昇三法 | 需給(出来高): 1.2倍 | セクター: 良 | ROE: 5.9% | 現在値: ¥1,923 | TP: ¥1,972 | SL: ¥1,898",
+    "【4061】総合スコア: 50点 | サイン: たくり線 | 需給(出来高): 1.1倍 | セクター: 良 | ROE: 4.4% | 現在値: ¥2,950 | TP: ¥3,034 | SL: ¥2,909",
+    "【7832】総合スコア: 50点 | サイン: 包み線 | 需給(出来高): 0.9倍 | セクター: 良 | ROE: 18.2% | 現在値: ¥7,296 | TP: ¥7,411 | SL: ¥7,239"
+  ],
+  "items": [
+    {
+      "ticker": "7974.T",
+      "name": "NINTENDO CO LTD",
+      "pattern_name": "包み線",
+      "win_rate": 0.6,
+      "sample_count": 15,
+      "avg_return_pct": 2.1502,
+      "quadrant_score": 75.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 25,
+        "technical": 15.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "包み線",
+      "vol_ratio": 1.41,
+      "sector_label": "良",
+      "roe_pct": 15.38,
+      "entry": 9016.0,
+      "tp": 9209.86,
+      "sl": 8919.07,
+      "formatted_line": "【7974】総合スコア: 75点 | サイン: 包み線 | 需給(出来高): 1.4倍 | セクター: 良 | ROE: 15.4% | 現在値: ¥9,016 | TP: ¥9,210 | SL: ¥8,919"
+    },
+    {
+      "ticker": "1721.T",
+      "name": "COMSYS HOLDINGS CORP",
+      "pattern_name": "スパイクロー",
+      "win_rate": 0.8,
+      "sample_count": 10,
+      "avg_return_pct": 1.836,
+      "quadrant_score": 75.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 40.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "たくり線",
+      "vol_ratio": 0.98,
+      "sector_label": "良",
+      "roe_pct": 10.52,
+      "entry": 5603.0,
+      "tp": 5705.87,
+      "sl": 5551.56,
+      "formatted_line": "【1721】総合スコア: 75点 | サイン: たくり線 | 需給(出来高): 1.0倍 | セクター: 良 | ROE: 10.5% | 現在値: ¥5,603 | TP: ¥5,706 | SL: ¥5,552"
+    },
+    {
+      "ticker": "7911.T",
+      "name": "TOPPAN HOLDINGS INC",
+      "pattern_name": "二本たくり線",
+      "win_rate": 0.8571,
+      "sample_count": 7,
+      "avg_return_pct": 2.5544,
+      "quadrant_score": 60.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 10,
+        "technical": 25.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "上昇三法",
+      "vol_ratio": 1.2,
+      "sector_label": "良",
+      "roe_pct": 5.88,
+      "entry": 1923.0,
+      "tp": 1972.12,
+      "sl": 1898.44,
+      "formatted_line": "【7911】総合スコア: 60点 | サイン: 上昇三法 | 需給(出来高): 1.2倍 | セクター: 良 | ROE: 5.9% | 現在値: ¥1,923 | TP: ¥1,972 | SL: ¥1,898"
+    },
+    {
+      "ticker": "4061.T",
+      "name": "DENKA COMPANY LIMITED",
+      "pattern_name": "ピンバー",
+      "win_rate": 0.6429,
+      "sample_count": 14,
+      "avg_return_pct": 2.8362,
+      "quadrant_score": 50.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "たくり線",
+      "vol_ratio": 1.15,
+      "sector_label": "良",
+      "roe_pct": 4.43,
+      "entry": 2950.5,
+      "tp": 3034.18,
+      "sl": 2908.66,
+      "formatted_line": "【4061】総合スコア: 50点 | サイン: たくり線 | 需給(出来高): 1.1倍 | セクター: 良 | ROE: 4.4% | 現在値: ¥2,950 | TP: ¥3,034 | SL: ¥2,909"
+    },
+    {
+      "ticker": "7832.T",
+      "name": "BANDAI NAMCO HOLDINGS INC",
+      "pattern_name": "包み線",
+      "win_rate": 0.6207,
+      "sample_count": 29,
+      "avg_return_pct": 1.573,
+      "quadrant_score": 50.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 15.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "包み線",
+      "vol_ratio": 0.93,
+      "sector_label": "良",
+      "roe_pct": 18.23,
+      "entry": 7296.0,
+      "tp": 7410.77,
+      "sl": 7238.62,
+      "formatted_line": "【7832】総合スコア: 50点 | サイン: 包み線 | 需給(出来高): 0.9倍 | セクター: 良 | ROE: 18.2% | 現在値: ¥7,296 | TP: ¥7,411 | SL: ¥7,239"
+    },
+    {
+      "ticker": "6098.T",
+      "name": "RECRUIT HOLDINGS CO LTD",
+      "pattern_name": "インサイドバー",
+      "win_rate": 0.6957,
+      "sample_count": 23,
+      "avg_return_pct": 1.5474,
+      "quadrant_score": 50.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 15.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "インサイドバー",
+      "vol_ratio": 0.75,
+      "sector_label": "良",
+      "roe_pct": 39.71,
+      "entry": 17565.0,
+      "tp": 17836.8,
+      "sl": 17429.1,
+      "formatted_line": "【6098】総合スコア: 50点 | サイン: インサイドバー | 需給(出来高): 0.8倍 | セクター: 良 | ROE: 39.7% | 現在値: ¥17,565 | TP: ¥17,837 | SL: ¥17,429"
+    },
+    {
+      "ticker": "8015.T",
+      "name": "TOYOTA TSUSHO CORP",
+      "pattern_name": "二本たくり線",
+      "win_rate": 0.7143,
+      "sample_count": 7,
+      "avg_return_pct": 3.331,
+      "quadrant_score": 45.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "たくり線",
+      "vol_ratio": 0.92,
+      "sector_label": "悪",
+      "roe_pct": 16.8,
+      "entry": 6260.0,
+      "tp": 6468.52,
+      "sl": 6155.74,
+      "formatted_line": "【8015】総合スコア: 45点 | サイン: たくり線 | 需給(出来高): 0.9倍 | セクター: 悪 | ROE: 16.8% | 現在値: ¥6,260 | TP: ¥6,469 | SL: ¥6,156"
+    },
+    {
+      "ticker": "3405.T",
+      "name": "KURARAY CO",
+      "pattern_name": "ピンバー",
+      "win_rate": 0.8,
+      "sample_count": 15,
+      "avg_return_pct": 1.9883,
+      "quadrant_score": 40.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 0.0
+      },
+      "quadrant_sign": "たくり線",
+      "vol_ratio": 0.85,
+      "sector_label": "良",
+      "roe_pct": 5.0,
+      "entry": 1824.5,
+      "tp": 1860.78,
+      "sl": 1806.36,
+      "formatted_line": "【3405】総合スコア: 40点 | サイン: たくり線 | 需給(出来高): 0.8倍 | セクター: 良 | ROE: 5.0% | 現在値: ¥1,824 | TP: ¥1,861 | SL: ¥1,806"
+    },
+    {
+      "ticker": "7203.T",
+      "name": "TOYOTA MOTOR CORP",
+      "pattern_name": "リバーサルロー",
+      "win_rate": 0.8,
+      "sample_count": 5,
+      "avg_return_pct": 3.5366,
+      "quadrant_score": 35.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 15.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "リバーサルロー",
+      "vol_ratio": 0.74,
+      "sector_label": "悪",
+      "roe_pct": 11.58,
+      "entry": 3381.0,
+      "tp": 3500.57,
+      "sl": 3321.21,
+      "formatted_line": "【7203】総合スコア: 35点 | サイン: リバーサルロー | 需給(出来高): 0.7倍 | セクター: 悪 | ROE: 11.6% | 現在値: ¥3,381 | TP: ¥3,501 | SL: ¥3,321"
+    },
+    {
+      "ticker": "2501.T",
+      "name": "SAPPORO BREWERIES LTD",
+      "pattern_name": "リバーサルロー",
+      "win_rate": 0.75,
+      "sample_count": 8,
+      "avg_return_pct": 2.2618,
+      "quadrant_score": 30.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 15.0,
+        "fundamental": 0.0
+      },
+      "quadrant_sign": "リバーサルロー",
+      "vol_ratio": 1.0,
+      "sector_label": "良",
+      "roe_pct": 5.0,
+      "entry": 2178.5,
+      "tp": 2227.77,
+      "sl": 2153.86,
+      "formatted_line": "【2501】総合スコア: 30点 | サイン: リバーサルロー | 需給(出来高): 1.0倍 | セクター: 良 | ROE: 5.0% | 現在値: ¥2,178 | TP: ¥2,228 | SL: ¥2,154"
+    }
+  ],
+  "items_sell": [
+    {
+      "ticker": "6146.T",
+      "name": "DISCO CORPORATION",
+      "pattern_name": "アウトサイドバー",
+      "entry": 44980.0,
+      "formatted_line": "【6146.T】アウトサイドバー | 勝率: 70% (サンプル20回) | 現在値: ¥44,980"
+    },
+    {
+      "ticker": "6753.T",
+      "name": "SHARP CORP",
+      "pattern_name": "スパイクハイ",
+      "entry": 426.0,
+      "formatted_line": "【6753.T】スパイクハイ | 勝率: 71% (サンプル21回) | 現在値: ¥426"
+    },
+    {
+      "ticker": "9005.T",
+      "name": "TOKYU CORP",
+      "pattern_name": "たくり",
+      "entry": 1544.0,
+      "formatted_line": "【9005.T】たくり | 勝率: 88% (サンプル17回) | 現在値: ¥1,544"
+    }
+  ],
+  "quadrant_stats": {
+    "before": 10,
+    "after": 10,
+    "mode": "rank",
+    "dropped_primary": 0,
+    "dropped_ma": 0,
+    "dropped_score": 0,
+    "unscored_kept": 0
+  }
+}
