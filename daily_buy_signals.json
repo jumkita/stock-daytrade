@@ -1,10 +1,301 @@
 {
-  "updated": "2026-12-16T17:08:04.282658+00:00",
+  "updated": "2026-12-17T06:18:06.293549+00:00",
   "backtest_driven": true,
   "quadrant_screening": true,
-  "unique_tickers": 0,
-  "signal_count": 0,
-  "quadrant_top": [],
-  "items": [],
-  "items_sell": []
+  "unique_tickers": 9,
+  "signal_count": 11,
+  "quadrant_top": [
+    "【6503】総合スコア: 60点 | サイン: 上昇三法、たくり線 | 需給(出来高): 0.7倍 | セクター: 良 | ROE: 12.1% | 現在値: ¥4,935 | TP: ¥5,059 | SL: ¥4,873",
+    "【5333】総合スコア: 50点 | サイン: 上昇三法、たくり線 | 需給(出来高): 0.9倍 | セクター: 良 | ROE: 12.2% | 現在値: ¥4,755 | TP: ¥4,890 | SL: ¥4,687",
+    "【6902】総合スコア: 50点 | サイン: たくり線 | 需給(出来高): 0.8倍 | セクター: 悪 | ROE: 8.9% | 現在値: ¥1,940 | TP: ¥1,985 | SL: ¥1,917",
+    "【4061】総合スコア: 50点 | サイン: 赤三兵 | 需給(出来高): 1.1倍 | セクター: 良 | ROE: 4.4% | 現在値: ¥3,001 | TP: ¥3,060 | SL: ¥2,972",
+    "【6902】総合スコア: 50点 | サイン: たくり線 | 需給(出来高): 0.8倍 | セクター: 悪 | ROE: 8.9% | 現在値: ¥1,940 | TP: ¥1,974 | SL: ¥1,922"
+  ],
+  "items": [
+    {
+      "ticker": "6503.T",
+      "name": "MITSUBISHI ELECTRIC CORP",
+      "pattern_name": "スパイクロー",
+      "win_rate": 0.8333,
+      "sample_count": 12,
+      "avg_return_pct": 2.5151,
+      "quadrant_score": 60.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "上昇三法、たくり線",
+      "vol_ratio": 0.65,
+      "sector_label": "良",
+      "roe_pct": 12.1,
+      "entry": 4935.0,
+      "tp": 5059.12,
+      "sl": 4872.94,
+      "formatted_line": "【6503】総合スコア: 60点 | サイン: 上昇三法、たくり線 | 需給(出来高): 0.7倍 | セクター: 良 | ROE: 12.1% | 現在値: ¥4,935 | TP: ¥5,059 | SL: ¥4,873"
+    },
+    {
+      "ticker": "5333.T",
+      "name": "NGK CORP",
+      "pattern_name": "スパイクロー",
+      "win_rate": 0.6,
+      "sample_count": 10,
+      "avg_return_pct": 2.8475,
+      "quadrant_score": 50.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "上昇三法、たくり線",
+      "vol_ratio": 0.87,
+      "sector_label": "良",
+      "roe_pct": 12.22,
+      "entry": 4755.0,
+      "tp": 4890.4,
+      "sl": 4687.3,
+      "formatted_line": "【5333】総合スコア: 50点 | サイン: 上昇三法、たくり線 | 需給(出来高): 0.9倍 | セクター: 良 | ROE: 12.2% | 現在値: ¥4,755 | TP: ¥4,890 | SL: ¥4,687"
+    },
+    {
+      "ticker": "6902.T",
+      "name": "DENSO CORP",
+      "pattern_name": "二本たくり線",
+      "win_rate": 0.6667,
+      "sample_count": 9,
+      "avg_return_pct": 2.3395,
+      "quadrant_score": 50.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 40.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "たくり線",
+      "vol_ratio": 0.81,
+      "sector_label": "悪",
+      "roe_pct": 8.93,
+      "entry": 1939.5,
+      "tp": 1984.87,
+      "sl": 1916.81,
+      "formatted_line": "【6902】総合スコア: 50点 | サイン: たくり線 | 需給(出来高): 0.8倍 | セクター: 悪 | ROE: 8.9% | 現在値: ¥1,940 | TP: ¥1,985 | SL: ¥1,917"
+    },
+    {
+      "ticker": "4061.T",
+      "name": "DENKA COMPANY LIMITED",
+      "pattern_name": "包み線",
+      "win_rate": 0.6875,
+      "sample_count": 32,
+      "avg_return_pct": 1.9497,
+      "quadrant_score": 50.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "赤三兵",
+      "vol_ratio": 1.06,
+      "sector_label": "良",
+      "roe_pct": 4.43,
+      "entry": 3001.0,
+      "tp": 3059.51,
+      "sl": 2971.74,
+      "formatted_line": "【4061】総合スコア: 50点 | サイン: 赤三兵 | 需給(出来高): 1.1倍 | セクター: 良 | ROE: 4.4% | 現在値: ¥3,001 | TP: ¥3,060 | SL: ¥2,972"
+    },
+    {
+      "ticker": "6902.T",
+      "name": "DENSO CORP",
+      "pattern_name": "ピンバー",
+      "win_rate": 0.7143,
+      "sample_count": 7,
+      "avg_return_pct": 1.7542,
+      "quadrant_score": 50.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 40.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "たくり線",
+      "vol_ratio": 0.81,
+      "sector_label": "悪",
+      "roe_pct": 8.93,
+      "entry": 1939.5,
+      "tp": 1973.52,
+      "sl": 1922.49,
+      "formatted_line": "【6902】総合スコア: 50点 | サイン: たくり線 | 需給(出来高): 0.8倍 | セクター: 悪 | ROE: 8.9% | 現在値: ¥1,940 | TP: ¥1,974 | SL: ¥1,922"
+    },
+    {
+      "ticker": "8053.T",
+      "name": "SUMITOMO CORP",
+      "pattern_name": "二本たくり線",
+      "win_rate": 0.9,
+      "sample_count": 10,
+      "avg_return_pct": 4.8769,
+      "quadrant_score": 45.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "ハンマー、たくり線",
+      "vol_ratio": 0.71,
+      "sector_label": "悪",
+      "roe_pct": 13.62,
+      "entry": 1603.5,
+      "tp": 1681.7,
+      "sl": 1564.4,
+      "formatted_line": "【8053】総合スコア: 45点 | サイン: ハンマー、たくり線 | 需給(出来高): 0.7倍 | セクター: 悪 | ROE: 13.6% | 現在値: ¥1,604 | TP: ¥1,682 | SL: ¥1,564"
+    },
+    {
+      "ticker": "8053.T",
+      "name": "SUMITOMO CORP",
+      "pattern_name": "スパイクロー",
+      "win_rate": 0.6,
+      "sample_count": 10,
+      "avg_return_pct": 2.8829,
+      "quadrant_score": 45.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "ハンマー、たくり線",
+      "vol_ratio": 0.71,
+      "sector_label": "悪",
+      "roe_pct": 13.62,
+      "entry": 1603.5,
+      "tp": 1649.73,
+      "sl": 1580.39,
+      "formatted_line": "【8053】総合スコア: 45点 | サイン: ハンマー、たくり線 | 需給(出来高): 0.7倍 | セクター: 悪 | ROE: 13.6% | 現在値: ¥1,604 | TP: ¥1,650 | SL: ¥1,580"
+    },
+    {
+      "ticker": "4005.T",
+      "name": "SUMITOMO CHEMICAL COMPANY",
+      "pattern_name": "二本たくり線",
+      "win_rate": 0.6667,
+      "sample_count": 9,
+      "avg_return_pct": 2.4476,
+      "quadrant_score": 35.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 0.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "二本たくり線",
+      "vol_ratio": 0.51,
+      "sector_label": "良",
+      "roe_pct": 9.77,
+      "entry": 462.9,
+      "tp": 474.23,
+      "sl": 457.24,
+      "formatted_line": "【4005】総合スコア: 35点 | サイン: 二本たくり線 | 需給(出来高): 0.5倍 | セクター: 良 | ROE: 9.8% | 現在値: ¥463 | TP: ¥474 | SL: ¥457"
+    },
+    {
+      "ticker": "5019.T",
+      "name": "IDEMITSU KOSAN CO.LTD",
+      "pattern_name": "二本たくり線",
+      "win_rate": 0.8333,
+      "sample_count": 6,
+      "avg_return_pct": 1.7974,
+      "quadrant_score": 20.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 0.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "二本たくり線",
+      "vol_ratio": 0.58,
+      "sector_label": "悪",
+      "roe_pct": 26.1,
+      "entry": 1078.0,
+      "tp": 1097.38,
+      "sl": 1068.31,
+      "formatted_line": "【5019】総合スコア: 20点 | サイン: 二本たくり線 | 需給(出来高): 0.6倍 | セクター: 悪 | ROE: 26.1% | 現在値: ¥1,078 | TP: ¥1,097 | SL: ¥1,068"
+    },
+    {
+      "ticker": "5901.T",
+      "name": "TOYO SEIKAN GROUP HOLDINGS LIMI",
+      "pattern_name": "インサイドバー",
+      "win_rate": 0.6471,
+      "sample_count": 34,
+      "avg_return_pct": 1.8352,
+      "quadrant_score": 15.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 0.0,
+        "fundamental": 0.0
+      },
+      "quadrant_sign": "インサイドバー",
+      "vol_ratio": 0.66,
+      "sector_label": "良",
+      "roe_pct": 6.85,
+      "entry": 4362.0,
+      "tp": 4442.05,
+      "sl": 4321.97,
+      "formatted_line": "【5901】総合スコア: 15点 | サイン: インサイドバー | 需給(出来高): 0.7倍 | セクター: 良 | ROE: 6.8% | 現在値: ¥4,362 | TP: ¥4,442 | SL: ¥4,322"
+    },
+    {
+      "ticker": "3086.T",
+      "name": "J FRONT RETAILING CO LTD",
+      "pattern_name": "インサイドバー",
+      "win_rate": 0.6897,
+      "sample_count": 29,
+      "avg_return_pct": 2.25,
+      "quadrant_score": 0.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 0.0,
+        "fundamental": 0.0
+      },
+      "quadrant_sign": "インサイドバー",
+      "vol_ratio": 0.45,
+      "sector_label": "悪",
+      "roe_pct": 6.4,
+      "entry": 2874.5,
+      "tp": 2939.18,
+      "sl": 2842.16,
+      "formatted_line": "【3086】総合スコア: 0点 | サイン: インサイドバー | 需給(出来高): 0.5倍 | セクター: 悪 | ROE: 6.4% | 現在値: ¥2,874 | TP: ¥2,939 | SL: ¥2,842"
+    }
+  ],
+  "items_sell": [
+    {
+      "ticker": "4502.T",
+      "name": "TAKEDA PHARMACEUTICAL CO LTD",
+      "pattern_name": "黒三兵",
+      "entry": 6806.0,
+      "formatted_line": "【4502.T】黒三兵 | 勝率: 71% (サンプル14回) | 現在値: ¥6,806"
+    },
+    {
+      "ticker": "6506.T",
+      "name": "YASKAWA ELECTRIC CORP",
+      "pattern_name": "赤三兵の先詰",
+      "entry": 4068.0,
+      "formatted_line": "【6506.T】赤三兵の先詰 | 勝率: 83% (サンプル6回) | 現在値: ¥4,068"
+    },
+    {
+      "ticker": "8233.T",
+      "name": "TAKASHIMAYA CO",
+      "pattern_name": "黒三兵",
+      "entry": 1949.0,
+      "formatted_line": "【8233.T】黒三兵 | 勝率: 73% (サンプル22回) | 現在値: ¥1,949"
+    }
+  ],
+  "quadrant_stats": {
+    "before": 11,
+    "after": 11,
+    "mode": "rank",
+    "dropped_primary": 0,
+    "dropped_ma": 0,
+    "dropped_score": 0,
+    "unscored_kept": 0
+  }
 }
