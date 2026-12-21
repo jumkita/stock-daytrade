@@ -1,0 +1,216 @@
+{
+  "updated": "2026-12-21T06:17:58.295177+00:00",
+  "backtest_driven": true,
+  "quadrant_screening": true,
+  "unique_tickers": 7,
+  "signal_count": 7,
+  "quadrant_top": [
+    "【7733】総合スコア: 75点 | サイン: たくり線 | 需給(出来高): 0.4倍 | セクター: 良 | ROE: 12.2% | 現在値: ¥1,986 | TP: ¥2,025 | SL: ¥1,966",
+    "【6674】総合スコア: 60点 | サイン: ハンマー、たくり線 | 需給(出来高): 0.7倍 | セクター: 良 | ROE: 12.7% | 現在値: ¥4,609 | TP: ¥4,825 | SL: ¥4,501",
+    "【6326】総合スコア: 60点 | サイン: 赤三兵 | 需給(出来高): 0.3倍 | セクター: 良 | ROE: 10.3% | 現在値: ¥2,464 | TP: ¥2,534 | SL: ¥2,430",
+    "【7832】総合スコア: 60点 | サイン: 赤三兵、上昇三法、たくり線 | 需給(出来高): 0.4倍 | セクター: 悪 | ROE: 18.2% | 現在値: ¥7,224 | TP: ¥7,411 | SL: ¥7,131",
+    "【4631】総合スコア: 50点 | サイン: 二本たくり線 | 需給(出来高): 0.6倍 | セクター: 良 | ROE: 13.9% | 現在値: ¥5,147 | TP: ¥5,294 | SL: ¥5,073"
+  ],
+  "items": [
+    {
+      "ticker": "7733.T",
+      "name": "OLYMPUS CORPORATION",
+      "pattern_name": "ピンバー",
+      "win_rate": 0.8571,
+      "sample_count": 7,
+      "avg_return_pct": 1.9809,
+      "quadrant_score": 75.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 40.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "たくり線",
+      "vol_ratio": 0.4,
+      "sector_label": "良",
+      "roe_pct": 12.24,
+      "entry": 1985.5,
+      "tp": 2024.83,
+      "sl": 1965.83,
+      "formatted_line": "【7733】総合スコア: 75点 | サイン: たくり線 | 需給(出来高): 0.4倍 | セクター: 良 | ROE: 12.2% | 現在値: ¥1,986 | TP: ¥2,025 | SL: ¥1,966"
+    },
+    {
+      "ticker": "6674.T",
+      "name": "GS YUASA CORP",
+      "pattern_name": "スパイクロー",
+      "win_rate": 0.8462,
+      "sample_count": 13,
+      "avg_return_pct": 4.6937,
+      "quadrant_score": 60.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "ハンマー、たくり線",
+      "vol_ratio": 0.66,
+      "sector_label": "良",
+      "roe_pct": 12.74,
+      "entry": 4609.0,
+      "tp": 4825.33,
+      "sl": 4500.83,
+      "formatted_line": "【6674】総合スコア: 60点 | サイン: ハンマー、たくり線 | 需給(出来高): 0.7倍 | セクター: 良 | ROE: 12.7% | 現在値: ¥4,609 | TP: ¥4,825 | SL: ¥4,501"
+    },
+    {
+      "ticker": "6326.T",
+      "name": "KUBOTA CORP",
+      "pattern_name": "二本たくり線",
+      "win_rate": 0.8333,
+      "sample_count": 6,
+      "avg_return_pct": 2.8033,
+      "quadrant_score": 60.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "赤三兵",
+      "vol_ratio": 0.31,
+      "sector_label": "良",
+      "roe_pct": 10.29,
+      "entry": 2464.5,
+      "tp": 2533.59,
+      "sl": 2429.96,
+      "formatted_line": "【6326】総合スコア: 60点 | サイン: 赤三兵 | 需給(出来高): 0.3倍 | セクター: 良 | ROE: 10.3% | 現在値: ¥2,464 | TP: ¥2,534 | SL: ¥2,430"
+    },
+    {
+      "ticker": "7832.T",
+      "name": "BANDAI NAMCO HOLDINGS INC",
+      "pattern_name": "スパイクロー",
+      "win_rate": 0.875,
+      "sample_count": 8,
+      "avg_return_pct": 2.5855,
+      "quadrant_score": 60.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 40.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "赤三兵、上昇三法、たくり線",
+      "vol_ratio": 0.4,
+      "sector_label": "悪",
+      "roe_pct": 18.23,
+      "entry": 7224.0,
+      "tp": 7410.78,
+      "sl": 7130.61,
+      "formatted_line": "【7832】総合スコア: 60点 | サイン: 赤三兵、上昇三法、たくり線 | 需給(出来高): 0.4倍 | セクター: 悪 | ROE: 18.2% | 現在値: ¥7,224 | TP: ¥7,411 | SL: ¥7,131"
+    },
+    {
+      "ticker": "4631.T",
+      "name": "DIC CORPORATION",
+      "pattern_name": "二本たくり線",
+      "win_rate": 0.6,
+      "sample_count": 15,
+      "avg_return_pct": 2.8585,
+      "quadrant_score": 50.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 15.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "二本たくり線",
+      "vol_ratio": 0.59,
+      "sector_label": "良",
+      "roe_pct": 13.87,
+      "entry": 5147.0,
+      "tp": 5294.13,
+      "sl": 5073.44,
+      "formatted_line": "【4631】総合スコア: 50点 | サイン: 二本たくり線 | 需給(出来高): 0.6倍 | セクター: 良 | ROE: 13.9% | 現在値: ¥5,147 | TP: ¥5,294 | SL: ¥5,073"
+    },
+    {
+      "ticker": "3436.T",
+      "name": "SUMCO CORPORATION",
+      "pattern_name": "二本たくり線",
+      "win_rate": 0.8182,
+      "sample_count": 11,
+      "avg_return_pct": 4.6309,
+      "quadrant_score": 40.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 0.0
+      },
+      "quadrant_sign": "たくり線",
+      "vol_ratio": 0.86,
+      "sector_label": "良",
+      "roe_pct": -2.78,
+      "entry": 2390.5,
+      "tp": 2501.2,
+      "sl": 2335.15,
+      "formatted_line": "【3436】総合スコア: 40点 | サイン: たくり線 | 需給(出来高): 0.9倍 | セクター: 良 | ROE: -2.8% | 現在値: ¥2,390 | TP: ¥2,501 | SL: ¥2,335"
+    },
+    {
+      "ticker": "5803.T",
+      "name": "FUJIKURA",
+      "pattern_name": "二本たくり線",
+      "win_rate": 0.7778,
+      "sample_count": 9,
+      "avg_return_pct": 3.3104,
+      "quadrant_score": 25.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 0.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "二本たくり線",
+      "vol_ratio": 1.03,
+      "sector_label": "良",
+      "roe_pct": 45.12,
+      "entry": 2478.0,
+      "tp": 2560.03,
+      "sl": 2436.98,
+      "formatted_line": "【5803】総合スコア: 25点 | サイン: 二本たくり線 | 需給(出来高): 1.0倍 | セクター: 良 | ROE: 45.1% | 現在値: ¥2,478 | TP: ¥2,560 | SL: ¥2,437"
+    }
+  ],
+  "items_sell": [
+    {
+      "ticker": "4004.T",
+      "name": "RESONAC HOLDINGS CORPORATION",
+      "pattern_name": "アウトサイドバー",
+      "entry": 14985.0,
+      "formatted_line": "【4004.T】アウトサイドバー | 勝率: 71% (サンプル17回) | 現在値: ¥14,985"
+    },
+    {
+      "ticker": "9005.T",
+      "name": "TOKYU CORP",
+      "pattern_name": "たくり",
+      "entry": 1556.5,
+      "formatted_line": "【9005.T】たくり | 勝率: 84% (サンプル19回) | 現在値: ¥1,556"
+    },
+    {
+      "ticker": "9434.T",
+      "name": "SOFTBANK CORP.",
+      "pattern_name": "赤三兵の先詰",
+      "entry": 248.8000030517578,
+      "formatted_line": "【9434.T】赤三兵の先詰 | 勝率: 100% (サンプル3回) | 現在値: ¥249"
+    },
+    {
+      "ticker": "9766.T",
+      "name": "KONAMI GROUP CORPORATION",
+      "pattern_name": "赤三兵の先詰",
+      "entry": 31880.0,
+      "formatted_line": "【9766.T】赤三兵の先詰 | 勝率: 100% (サンプル3回) | 現在値: ¥31,880"
+    }
+  ],
+  "quadrant_stats": {
+    "before": 7,
+    "after": 7,
+    "mode": "rank",
+    "dropped_primary": 0,
+    "dropped_ma": 0,
+    "dropped_score": 0,
+    "unscored_kept": 0
+  }
+}
