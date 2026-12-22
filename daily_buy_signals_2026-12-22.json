@@ -1,10 +1,177 @@
 {
-  "updated": "2026-12-21T15:02:09.109996+00:00",
+  "updated": "2026-12-22T06:17:24.186088+00:00",
   "backtest_driven": true,
   "quadrant_screening": true,
-  "unique_tickers": 0,
-  "signal_count": 0,
-  "quadrant_top": [],
-  "items": [],
-  "items_sell": []
+  "unique_tickers": 5,
+  "signal_count": 5,
+  "quadrant_top": [
+    "【7832】総合スコア: 60点 | サイン: 赤三兵、上昇三法、たくり線 | 需給(出来高): 0.6倍 | セクター: 悪 | ROE: 18.2% | 現在値: ¥7,303 | TP: ¥7,492 | SL: ¥7,209",
+    "【4631】総合スコア: 50点 | サイン: 二本たくり線 | 需給(出来高): 0.6倍 | セクター: 良 | ROE: 13.9% | 現在値: ¥5,168 | TP: ¥5,316 | SL: ¥5,094",
+    "【5714】総合スコア: 45点 | サイン: 明けの明星 | 需給(出来高): 0.6倍 | セクター: 悪 | ROE: 20.3% | 現在値: ¥7,733 | TP: ¥7,863 | SL: ¥7,668",
+    "【8750】総合スコア: 20点 | サイン: 二本たくり線 | 需給(出来高): 0.4倍 | セクター: 悪 | ROE: 12.3% | 現在値: ¥1,753 | TP: ¥1,784 | SL: ¥1,738",
+    "【3436】総合スコア: 15点 | サイン: 二本たくり線 | 需給(出来高): 0.7倍 | セクター: 良 | ROE: -2.8% | 現在値: ¥2,316 | TP: ¥2,421 | SL: ¥2,263"
+  ],
+  "items": [
+    {
+      "ticker": "7832.T",
+      "name": "BANDAI NAMCO HOLDINGS INC",
+      "pattern_name": "スパイクロー",
+      "win_rate": 0.875,
+      "sample_count": 8,
+      "avg_return_pct": 2.5855,
+      "quadrant_score": 60.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 40.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "赤三兵、上昇三法、たくり線",
+      "vol_ratio": 0.55,
+      "sector_label": "悪",
+      "roe_pct": 18.23,
+      "entry": 7303.0,
+      "tp": 7491.82,
+      "sl": 7208.59,
+      "formatted_line": "【7832】総合スコア: 60点 | サイン: 赤三兵、上昇三法、たくり線 | 需給(出来高): 0.6倍 | セクター: 悪 | ROE: 18.2% | 現在値: ¥7,303 | TP: ¥7,492 | SL: ¥7,209"
+    },
+    {
+      "ticker": "4631.T",
+      "name": "DIC CORPORATION",
+      "pattern_name": "二本たくり線",
+      "win_rate": 0.6,
+      "sample_count": 15,
+      "avg_return_pct": 2.8585,
+      "quadrant_score": 50.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 15.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "二本たくり線",
+      "vol_ratio": 0.6,
+      "sector_label": "良",
+      "roe_pct": 13.87,
+      "entry": 5168.0,
+      "tp": 5315.73,
+      "sl": 5094.14,
+      "formatted_line": "【4631】総合スコア: 50点 | サイン: 二本たくり線 | 需給(出来高): 0.6倍 | セクター: 良 | ROE: 13.9% | 現在値: ¥5,168 | TP: ¥5,316 | SL: ¥5,094"
+    },
+    {
+      "ticker": "5714.T",
+      "name": "DOWA HOLDINGS",
+      "pattern_name": "包み線",
+      "win_rate": 0.65,
+      "sample_count": 20,
+      "avg_return_pct": 1.6841,
+      "quadrant_score": 45.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "明けの明星",
+      "vol_ratio": 0.63,
+      "sector_label": "悪",
+      "roe_pct": 20.34,
+      "entry": 7733.0,
+      "tp": 7863.23,
+      "sl": 7667.88,
+      "formatted_line": "【5714】総合スコア: 45点 | サイン: 明けの明星 | 需給(出来高): 0.6倍 | セクター: 悪 | ROE: 20.3% | 現在値: ¥7,733 | TP: ¥7,863 | SL: ¥7,668"
+    },
+    {
+      "ticker": "8750.T",
+      "name": "DAIICHI LIFE GROUP INC",
+      "pattern_name": "二本たくり線",
+      "win_rate": 0.7857,
+      "sample_count": 14,
+      "avg_return_pct": 1.7454,
+      "quadrant_score": 20.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 0.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "二本たくり線",
+      "vol_ratio": 0.36,
+      "sector_label": "悪",
+      "roe_pct": 12.31,
+      "entry": 1753.0,
+      "tp": 1783.6,
+      "sl": 1737.7,
+      "formatted_line": "【8750】総合スコア: 20点 | サイン: 二本たくり線 | 需給(出来高): 0.4倍 | セクター: 悪 | ROE: 12.3% | 現在値: ¥1,753 | TP: ¥1,784 | SL: ¥1,738"
+    },
+    {
+      "ticker": "3436.T",
+      "name": "SUMCO CORPORATION",
+      "pattern_name": "二本たくり線",
+      "win_rate": 0.8182,
+      "sample_count": 11,
+      "avg_return_pct": 4.5609,
+      "quadrant_score": 15.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 0.0,
+        "fundamental": 0.0
+      },
+      "quadrant_sign": "二本たくり線",
+      "vol_ratio": 0.68,
+      "sector_label": "良",
+      "roe_pct": -2.78,
+      "entry": 2315.5,
+      "tp": 2421.11,
+      "sl": 2262.7,
+      "formatted_line": "【3436】総合スコア: 15点 | サイン: 二本たくり線 | 需給(出来高): 0.7倍 | セクター: 良 | ROE: -2.8% | 現在値: ¥2,316 | TP: ¥2,421 | SL: ¥2,263"
+    }
+  ],
+  "items_sell": [
+    {
+      "ticker": "4755.T",
+      "name": "RAKUTEN GROUP INC",
+      "pattern_name": "たくり",
+      "entry": 605.9000244140625,
+      "formatted_line": "【4755.T】たくり | 勝率: 73% (サンプル15回) | 現在値: ¥606"
+    },
+    {
+      "ticker": "5214.T",
+      "name": "NIPPON ELECTRIC GLASS",
+      "pattern_name": "リバーサルハイ",
+      "entry": 5093.0,
+      "formatted_line": "【5214.T】リバーサルハイ | 勝率: 70% (サンプル10回) | 現在値: ¥5,093"
+    },
+    {
+      "ticker": "7974.T",
+      "name": "NINTENDO CO LTD",
+      "pattern_name": "リバーサルハイ",
+      "entry": 9174.0,
+      "formatted_line": "【7974.T】リバーサルハイ | 勝率: 71% (サンプル7回) | 現在値: ¥9,174"
+    },
+    {
+      "ticker": "9009.T",
+      "name": "KEISEI ELECTRIC RAILWAY CO",
+      "pattern_name": "スパイクハイ",
+      "entry": 1552.5,
+      "formatted_line": "【9009.T】スパイクハイ | 勝率: 70% (サンプル20回) | 現在値: ¥1,552"
+    },
+    {
+      "ticker": "9434.T",
+      "name": "SOFTBANK CORP.",
+      "pattern_name": "赤三兵の先詰",
+      "entry": 251.5,
+      "formatted_line": "【9434.T】赤三兵の先詰 | 勝率: 100% (サンプル3回) | 現在値: ¥252"
+    }
+  ],
+  "quadrant_stats": {
+    "before": 5,
+    "after": 5,
+    "mode": "rank",
+    "dropped_primary": 0,
+    "dropped_ma": 0,
+    "dropped_score": 0,
+    "unscored_kept": 0
+  }
 }
