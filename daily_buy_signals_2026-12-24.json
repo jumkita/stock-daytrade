@@ -1,0 +1,233 @@
+{
+  "updated": "2026-12-24T06:18:38.462387+00:00",
+  "backtest_driven": true,
+  "quadrant_screening": true,
+  "unique_tickers": 9,
+  "signal_count": 9,
+  "quadrant_top": [
+    "【6113】総合スコア: 65点 | サイン: たくり線 | 需給(出来高): 0.4倍 | セクター: 良 | ROE: 7.3% | 現在値: ¥2,555 | TP: ¥2,610 | SL: ¥2,528",
+    "【4704】総合スコア: 65点 | サイン: 上昇三法 | 需給(出来高): 0.5倍 | セクター: 良 | ROE: 24.2% | 現在値: ¥8,160 | TP: ¥8,291 | SL: ¥8,095",
+    "【9021】総合スコア: 50点 | サイン: たくり線 | 需給(出来高): 0.6倍 | セクター: 悪 | ROE: 9.0% | 現在値: ¥3,323 | TP: ¥3,384 | SL: ¥3,292",
+    "【7752】総合スコア: 50点 | サイン: 明けの明星 | 需給(出来高): 0.4倍 | セクター: 良 | ROE: 7.7% | 現在値: ¥1,658 | TP: ¥1,688 | SL: ¥1,643",
+    "【9766】総合スコア: 50点 | サイン: インサイドバー | 需給(出来高): 0.5倍 | セクター: 良 | ROE: 23.3% | 現在値: ¥31,990 | TP: ¥32,524 | SL: ¥31,723"
+  ],
+  "items": [
+    {
+      "ticker": "6113.T",
+      "name": "AMADA CO LTD",
+      "pattern_name": "ピンバー",
+      "win_rate": 0.7333,
+      "sample_count": 15,
+      "avg_return_pct": 2.1345,
+      "quadrant_score": 65.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 40.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "たくり線",
+      "vol_ratio": 0.41,
+      "sector_label": "良",
+      "roe_pct": 7.34,
+      "entry": 2555.0,
+      "tp": 2609.54,
+      "sl": 2527.73,
+      "formatted_line": "【6113】総合スコア: 65点 | サイン: たくり線 | 需給(出来高): 0.4倍 | セクター: 良 | ROE: 7.3% | 現在値: ¥2,555 | TP: ¥2,610 | SL: ¥2,528"
+    },
+    {
+      "ticker": "4704.T",
+      "name": "TREND MICRO INC",
+      "pattern_name": "陰線後の陽線",
+      "win_rate": 0.6042,
+      "sample_count": 48,
+      "avg_return_pct": 1.6045,
+      "quadrant_score": 65.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 40.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "上昇三法",
+      "vol_ratio": 0.48,
+      "sector_label": "良",
+      "roe_pct": 24.16,
+      "entry": 8160.0,
+      "tp": 8290.93,
+      "sl": 8094.54,
+      "formatted_line": "【4704】総合スコア: 65点 | サイン: 上昇三法 | 需給(出来高): 0.5倍 | セクター: 良 | ROE: 24.2% | 現在値: ¥8,160 | TP: ¥8,291 | SL: ¥8,095"
+    },
+    {
+      "ticker": "9021.T",
+      "name": "WEST JAPAN RAILWAY CO",
+      "pattern_name": "ピンバー",
+      "win_rate": 0.8571,
+      "sample_count": 14,
+      "avg_return_pct": 1.845,
+      "quadrant_score": 50.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 40.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "たくり線",
+      "vol_ratio": 0.57,
+      "sector_label": "悪",
+      "roe_pct": 8.96,
+      "entry": 3323.0,
+      "tp": 3384.31,
+      "sl": 3292.35,
+      "formatted_line": "【9021】総合スコア: 50点 | サイン: たくり線 | 需給(出来高): 0.6倍 | セクター: 悪 | ROE: 9.0% | 現在値: ¥3,323 | TP: ¥3,384 | SL: ¥3,292"
+    },
+    {
+      "ticker": "7752.T",
+      "name": "RICOH CO",
+      "pattern_name": "包み線",
+      "win_rate": 0.6786,
+      "sample_count": 28,
+      "avg_return_pct": 1.8021,
+      "quadrant_score": 50.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "明けの明星",
+      "vol_ratio": 0.42,
+      "sector_label": "良",
+      "roe_pct": 7.74,
+      "entry": 1658.0,
+      "tp": 1687.88,
+      "sl": 1643.06,
+      "formatted_line": "【7752】総合スコア: 50点 | サイン: 明けの明星 | 需給(出来高): 0.4倍 | セクター: 良 | ROE: 7.7% | 現在値: ¥1,658 | TP: ¥1,688 | SL: ¥1,643"
+    },
+    {
+      "ticker": "9766.T",
+      "name": "KONAMI GROUP CORPORATION",
+      "pattern_name": "インサイドバー",
+      "win_rate": 0.64,
+      "sample_count": 25,
+      "avg_return_pct": 1.6692,
+      "quadrant_score": 50.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 15.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "インサイドバー",
+      "vol_ratio": 0.5,
+      "sector_label": "良",
+      "roe_pct": 23.32,
+      "entry": 31990.0,
+      "tp": 32523.98,
+      "sl": 31723.01,
+      "formatted_line": "【9766】総合スコア: 50点 | サイン: インサイドバー | 需給(出来高): 0.5倍 | セクター: 良 | ROE: 23.3% | 現在値: ¥31,990 | TP: ¥32,524 | SL: ¥31,723"
+    },
+    {
+      "ticker": "8601.T",
+      "name": "DAIWA SECURITIES GROUP",
+      "pattern_name": "二本たくり線",
+      "win_rate": 0.6875,
+      "sample_count": 16,
+      "avg_return_pct": 1.5724,
+      "quadrant_score": 45.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "明けの明星、たくり線",
+      "vol_ratio": 0.39,
+      "sector_label": "悪",
+      "roe_pct": 10.83,
+      "entry": 1710.5,
+      "tp": 1737.4,
+      "sl": 1697.05,
+      "formatted_line": "【8601】総合スコア: 45点 | サイン: 明けの明星、たくり線 | 需給(出来高): 0.4倍 | セクター: 悪 | ROE: 10.8% | 現在値: ¥1,710 | TP: ¥1,737 | SL: ¥1,697"
+    },
+    {
+      "ticker": "6723.T",
+      "name": "RENESAS ELECTRONICS CORP",
+      "pattern_name": "ピンバー",
+      "win_rate": 0.6429,
+      "sample_count": 14,
+      "avg_return_pct": 5.7413,
+      "quadrant_score": 35.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 0.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "ピンバー",
+      "vol_ratio": 0.26,
+      "sector_label": "良",
+      "roe_pct": 23.6,
+      "entry": 2536.0,
+      "tp": 2681.6,
+      "sl": 2463.2,
+      "formatted_line": "【6723】総合スコア: 35点 | サイン: ピンバー | 需給(出来高): 0.3倍 | セクター: 良 | ROE: 23.6% | 現在値: ¥2,536 | TP: ¥2,682 | SL: ¥2,463"
+    },
+    {
+      "ticker": "6752.T",
+      "name": "PANASONIC HOLDINGS CORP",
+      "pattern_name": "二本たくり線",
+      "win_rate": 0.75,
+      "sample_count": 8,
+      "avg_return_pct": 4.7567,
+      "quadrant_score": 25.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 0.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "二本たくり線",
+      "vol_ratio": 0.41,
+      "sector_label": "良",
+      "roe_pct": 6.51,
+      "entry": 2950.5,
+      "tp": 3090.85,
+      "sl": 2880.33,
+      "formatted_line": "【6752】総合スコア: 25点 | サイン: 二本たくり線 | 需給(出来高): 0.4倍 | セクター: 良 | ROE: 6.5% | 現在値: ¥2,950 | TP: ¥3,091 | SL: ¥2,880"
+    },
+    {
+      "ticker": "2002.T",
+      "name": "NISSHIN SEIFUN GROUP INC",
+      "pattern_name": "スパイクロー",
+      "win_rate": 0.6667,
+      "sample_count": 9,
+      "avg_return_pct": 2.0159,
+      "quadrant_score": 25.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 15.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "スパイクロー",
+      "vol_ratio": 0.37,
+      "sector_label": "悪",
+      "roe_pct": 7.93,
+      "entry": 2358.0,
+      "tp": 2405.53,
+      "sl": 2334.23,
+      "formatted_line": "【2002】総合スコア: 25点 | サイン: スパイクロー | 需給(出来高): 0.4倍 | セクター: 悪 | ROE: 7.9% | 現在値: ¥2,358 | TP: ¥2,406 | SL: ¥2,334"
+    }
+  ],
+  "items_sell": [],
+  "quadrant_stats": {
+    "before": 9,
+    "after": 9,
+    "mode": "rank",
+    "dropped_primary": 0,
+    "dropped_ma": 0,
+    "dropped_score": 0,
+    "unscored_kept": 0
+  }
+}
