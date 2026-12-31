@@ -1,0 +1,283 @@
+{
+  "updated": "2026-12-31T06:18:34.648876+00:00",
+  "backtest_driven": true,
+  "quadrant_screening": true,
+  "unique_tickers": 8,
+  "signal_count": 9,
+  "quadrant_top": [
+    "【7752】総合スコア: 90点 | サイン: 赤三兵、上昇三法 | 需給(出来高): 1.3倍 | セクター: 良 | ROE: 7.7% | 現在値: ¥1,714 | TP: ¥1,746 | SL: ¥1,699",
+    "【5714】総合スコア: 85点 | サイン: 赤三兵、上昇三法 | 需給(出来高): 1.2倍 | セクター: 良 | ROE: 20.3% | 現在値: ¥8,121 | TP: ¥8,254 | SL: ¥8,055",
+    "【9502】総合スコア: 80点 | サイン: 上昇三法 | 需給(出来高): 1.3倍 | セクター: 良 | ROE: -7.1% | 現在値: ¥2,703 | TP: ¥2,746 | SL: ¥2,681",
+    "【7832】総合スコア: 75点 | サイン: リバーサルロー | 需給(出来高): 1.5倍 | セクター: 良 | ROE: 18.2% | 現在値: ¥7,286 | TP: ¥7,512 | SL: ¥7,173",
+    "【5803】総合スコア: 75点 | サイン: 赤三兵、上昇三法 | 需給(出来高): 1.4倍 | セクター: 良 | ROE: 45.1% | 現在値: ¥2,558 | TP: ¥2,598 | SL: ¥2,538"
+  ],
+  "items": [
+    {
+      "ticker": "7752.T",
+      "name": "RICOH CO",
+      "pattern_name": "包み線",
+      "win_rate": 0.6786,
+      "sample_count": 28,
+      "avg_return_pct": 1.8149,
+      "quadrant_score": 90.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 25,
+        "technical": 40.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "赤三兵、上昇三法",
+      "vol_ratio": 1.26,
+      "sector_label": "良",
+      "roe_pct": 7.74,
+      "entry": 1714.5,
+      "tp": 1745.62,
+      "sl": 1698.94,
+      "formatted_line": "【7752】総合スコア: 90点 | サイン: 赤三兵、上昇三法 | 需給(出来高): 1.3倍 | セクター: 良 | ROE: 7.7% | 現在値: ¥1,714 | TP: ¥1,746 | SL: ¥1,699"
+    },
+    {
+      "ticker": "5714.T",
+      "name": "DOWA HOLDINGS",
+      "pattern_name": "包み線",
+      "win_rate": 0.6667,
+      "sample_count": 21,
+      "avg_return_pct": 1.6364,
+      "quadrant_score": 85.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 10,
+        "technical": 40.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "赤三兵、上昇三法",
+      "vol_ratio": 1.16,
+      "sector_label": "良",
+      "roe_pct": 20.34,
+      "entry": 8121.0,
+      "tp": 8253.89,
+      "sl": 8054.55,
+      "formatted_line": "【5714】総合スコア: 85点 | サイン: 赤三兵、上昇三法 | 需給(出来高): 1.2倍 | セクター: 良 | ROE: 20.3% | 現在値: ¥8,121 | TP: ¥8,254 | SL: ¥8,055"
+    },
+    {
+      "ticker": "9502.T",
+      "name": "CHUBU ELECTRIC POWER CO INC",
+      "pattern_name": "包み線",
+      "win_rate": 0.75,
+      "sample_count": 28,
+      "avg_return_pct": 1.5971,
+      "quadrant_score": 80.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 25,
+        "technical": 40.0,
+        "fundamental": 0.0
+      },
+      "quadrant_sign": "上昇三法",
+      "vol_ratio": 1.32,
+      "sector_label": "良",
+      "roe_pct": -7.11,
+      "entry": 2703.0,
+      "tp": 2746.17,
+      "sl": 2681.42,
+      "formatted_line": "【9502】総合スコア: 80点 | サイン: 上昇三法 | 需給(出来高): 1.3倍 | セクター: 良 | ROE: -7.1% | 現在値: ¥2,703 | TP: ¥2,746 | SL: ¥2,681"
+    },
+    {
+      "ticker": "7832.T",
+      "name": "BANDAI NAMCO HOLDINGS INC",
+      "pattern_name": "リバーサルロー",
+      "win_rate": 0.8571,
+      "sample_count": 7,
+      "avg_return_pct": 3.1029,
+      "quadrant_score": 75.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 25,
+        "technical": 15.0,
+        "fundamental": 20.0
+      },
+      "quadrant_sign": "リバーサルロー",
+      "vol_ratio": 1.49,
+      "sector_label": "良",
+      "roe_pct": 18.23,
+      "entry": 7286.0,
+      "tp": 7512.08,
+      "sl": 7172.96,
+      "formatted_line": "【7832】総合スコア: 75点 | サイン: リバーサルロー | 需給(出来高): 1.5倍 | セクター: 良 | ROE: 18.2% | 現在値: ¥7,286 | TP: ¥7,512 | SL: ¥7,173"
+    },
+    {
+      "ticker": "5803.T",
+      "name": "FUJIKURA",
+      "pattern_name": "包み線",
+      "win_rate": 0.6,
+      "sample_count": 25,
+      "avg_return_pct": 1.5787,
+      "quadrant_score": 75.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 25,
+        "technical": 25.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "赤三兵、上昇三法",
+      "vol_ratio": 1.35,
+      "sector_label": "良",
+      "roe_pct": 45.12,
+      "entry": 2558.0,
+      "tp": 2598.38,
+      "sl": 2537.81,
+      "formatted_line": "【5803】総合スコア: 75点 | サイン: 赤三兵、上昇三法 | 需給(出来高): 1.4倍 | セクター: 良 | ROE: 45.1% | 現在値: ¥2,558 | TP: ¥2,598 | SL: ¥2,538"
+    },
+    {
+      "ticker": "5301.T",
+      "name": "TOKAI CARBON CO",
+      "pattern_name": "二本たくり線",
+      "win_rate": 0.625,
+      "sample_count": 8,
+      "avg_return_pct": 5.2854,
+      "quadrant_score": 50.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "たくり線",
+      "vol_ratio": 0.64,
+      "sector_label": "良",
+      "roe_pct": 7.22,
+      "entry": 1579.0,
+      "tp": 1662.46,
+      "sl": 1537.27,
+      "formatted_line": "【5301】総合スコア: 50点 | サイン: たくり線 | 需給(出来高): 0.6倍 | セクター: 良 | ROE: 7.2% | 現在値: ¥1,579 | TP: ¥1,662 | SL: ¥1,537"
+    },
+    {
+      "ticker": "5301.T",
+      "name": "TOKAI CARBON CO",
+      "pattern_name": "インサイドバー",
+      "win_rate": 0.6364,
+      "sample_count": 22,
+      "avg_return_pct": 1.9843,
+      "quadrant_score": 50.0,
+      "quadrant_breakdown": {
+        "sector": 15,
+        "volume": 0.0,
+        "technical": 25.0,
+        "fundamental": 10.0
+      },
+      "quadrant_sign": "たくり線",
+      "vol_ratio": 0.64,
+      "sector_label": "良",
+      "roe_pct": 7.22,
+      "entry": 1579.0,
+      "tp": 1610.33,
+      "sl": 1563.33,
+      "formatted_line": "【5301】総合スコア: 50点 | サイン: たくり線 | 需給(出来高): 0.6倍 | セクター: 良 | ROE: 7.2% | 現在値: ¥1,579 | TP: ¥1,610 | SL: ¥1,563"
+    },
+    {
+      "ticker": "4061.T",
+      "name": "DENKA COMPANY LIMITED",
+      "pattern_name": "包み線",
+      "win_rate": 0.7059,
+      "sample_count": 34,
+      "avg_return_pct": 2.2046,
+      "quadrant_score": 40.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 40.0,
+        "fundamental": 0.0
+      },
+      "quadrant_sign": "赤三兵",
+      "vol_ratio": 0.97,
+      "sector_label": "悪",
+      "roe_pct": 4.43,
+      "entry": 3223.0,
+      "tp": 3294.05,
+      "sl": 3187.47,
+      "formatted_line": "【4061】総合スコア: 40点 | サイン: 赤三兵 | 需給(出来高): 1.0倍 | セクター: 悪 | ROE: 4.4% | 現在値: ¥3,223 | TP: ¥3,294 | SL: ¥3,187"
+    },
+    {
+      "ticker": "2501.T",
+      "name": "SAPPORO BREWERIES LTD",
+      "pattern_name": "リバーサルロー",
+      "win_rate": 0.7778,
+      "sample_count": 9,
+      "avg_return_pct": 2.4825,
+      "quadrant_score": 15.0,
+      "quadrant_breakdown": {
+        "sector": 0.0,
+        "volume": 0.0,
+        "technical": 15.0,
+        "fundamental": 0.0
+      },
+      "quadrant_sign": "リバーサルロー",
+      "vol_ratio": 0.91,
+      "sector_label": "悪",
+      "roe_pct": 5.0,
+      "entry": 2026.5,
+      "tp": 2076.81,
+      "sl": 2001.35,
+      "formatted_line": "【2501】総合スコア: 15点 | サイン: リバーサルロー | 需給(出来高): 0.9倍 | セクター: 悪 | ROE: 5.0% | 現在値: ¥2,026 | TP: ¥2,077 | SL: ¥2,001"
+    }
+  ],
+  "items_sell": [
+    {
+      "ticker": "1801.T",
+      "name": "TAISEI CORP",
+      "pattern_name": "リバーサルハイ",
+      "entry": 12770.0,
+      "formatted_line": "【1801.T】リバーサルハイ | 勝率: 80% (サンプル5回) | 現在値: ¥12,770"
+    },
+    {
+      "ticker": "1812.T",
+      "name": "KAJIMA CORP",
+      "pattern_name": "リバーサルハイ",
+      "entry": 5079.0,
+      "formatted_line": "【1812.T】リバーサルハイ | 勝率: 73% (サンプル11回) | 現在値: ¥5,079"
+    },
+    {
+      "ticker": "7012.T",
+      "name": "KAWASAKI HEAVY INDUSTRIES",
+      "pattern_name": "リバーサルハイ",
+      "entry": 2049.5,
+      "formatted_line": "【7012.T】リバーサルハイ | 勝率: 71% (サンプル14回) | 現在値: ¥2,050"
+    },
+    {
+      "ticker": "7013.T",
+      "name": "IHI CORPORATION",
+      "pattern_name": "スパイクハイ",
+      "entry": 2852.0,
+      "formatted_line": "【7013.T】スパイクハイ | 勝率: 70% (サンプル20回) | 現在値: ¥2,852"
+    },
+    {
+      "ticker": "8306.T",
+      "name": "MITSUBISHI UFJ FINANCIAL GROUP",
+      "pattern_name": "リバーサルハイ",
+      "entry": 3092.0,
+      "formatted_line": "【8306.T】リバーサルハイ | 勝率: 70% (サンプル10回) | 現在値: ¥3,092"
+    },
+    {
+      "ticker": "8830.T",
+      "name": "SUMITOMO REALTY & DEVELOPMENT C",
+      "pattern_name": "スパイクハイ",
+      "entry": 3725.0,
+      "formatted_line": "【8830.T】スパイクハイ | 勝率: 80% (サンプル15回) | 現在値: ¥3,725"
+    },
+    {
+      "ticker": "9008.T",
+      "name": "KEIO CORPORATION",
+      "pattern_name": "スパイクハイ",
+      "entry": 739.0,
+      "formatted_line": "【9008.T】スパイクハイ | 勝率: 71% (サンプル21回) | 現在値: ¥739"
+    }
+  ],
+  "quadrant_stats": {
+    "before": 9,
+    "after": 9,
+    "mode": "rank",
+    "dropped_primary": 0,
+    "dropped_ma": 0,
+    "dropped_score": 0,
+    "unscored_kept": 0
+  }
+}
